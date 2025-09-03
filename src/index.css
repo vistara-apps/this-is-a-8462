@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    border-color: hsl(217, 32%, 17%);
+  }
+  
+  body {
+    background-color: hsl(222, 84%, 5%);
+    color: hsl(210, 40%, 98%);
+  }
+}
+
+@layer components {
+  .btn-primary {
+    background-color: hsl(210, 95%, 55%);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+  }
+  
+  .btn-primary:hover {
+    background-color: hsl(210, 95%, 50%);
+  }
+  
+  .btn-secondary {
+    background-color: hsl(217, 32%, 17%);
+    color: hsl(210, 40%, 98%);
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+  }
+  
+  .btn-secondary:hover {
+    background-color: hsl(217, 32%, 22%);
+  }
+  
+  .surface {
+    background-color: hsl(217, 32%, 8%);
+    border: 1px solid hsl(217, 32%, 17%);
+    border-radius: 12px;
+  }
+}
